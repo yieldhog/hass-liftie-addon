@@ -3,6 +3,16 @@
 All notable changes to the Liftie add-on are documented here. Versions track
 the bundled Liftie release with a `-N` packaging suffix (e.g. `4.4.0-1`).
 
+## 4.5.0-1 — 2026-12-15
+
+- Bundled Liftie version: **4.4.2 → 4.5.0**.
+- **Updated bundled Liftie** `05bbe05` → `768e447` ([upstream changes](https://github.com/pirxpilot/liftie/compare/05bbe05e39c601640eea23ddcd8cf36ab883eda4...768e447b4d69897fd72c44422c8eb55aa3351a90)).
+- Resorts: 202 bundled — added `powderhorn`.
+- Upstream commits:
+  - Release 4.5.0
+  - fix: scope powderhorn selector to lifts list and read status from pill class
+  - feat: add powderhorn
+
 ## 4.4.2-1 — 2026-11-09
 
 - Bundled Liftie version: **4.4.1 → 4.4.2**.
