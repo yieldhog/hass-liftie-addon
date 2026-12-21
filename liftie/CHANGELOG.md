@@ -3,6 +3,19 @@
 All notable changes to the Liftie add-on are documented here. Versions track
 the bundled Liftie release with a `-N` packaging suffix (e.g. `4.4.0-1`).
 
+## 4.5.1-1 — 2026-12-21
+
+- Bundled Liftie version: **4.5.0 → 4.5.1**.
+- **Updated bundled Liftie** `768e447` → `49319d9` ([upstream changes](https://github.com/pirxpilot/liftie/compare/768e447b4d69897fd72c44422c8eb55aa3351a90...49319d984464ba14ec93f79b74ad9085215771c9)).
+- Resorts: 202 bundled — no resort changes.
+- Upstream commits:
+  - Release 4.5.1
+  - update github actions
+  - soft dependecy update
+  - upgrade `debounce` to 4.0.0
+  - upgrade `biome` to 2.6.11
+  - migrate to `pnpm` 12
+
 ## 4.5.0-1 — 2026-12-15
 
 - Bundled Liftie version: **4.4.2 → 4.5.0**.
